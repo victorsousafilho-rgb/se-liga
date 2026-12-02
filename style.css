@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --azul-cinza
+    --azul-escuro
+}
+header{
+    background-color: var(--azul-cinza);
+    color; var(--azul-escuro);
+    padding: 20px;
+    text-alingn: center; 
+}
+body{
+    backgrond-color: var(--azul-cinza)
+    color: var(--azul);
+    text-alingn: center; 
+}
+.titulo-poema{
+    font-size: 32px;
+    padding: ;
